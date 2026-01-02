@@ -1,6 +1,6 @@
 ### Hi there 👋, Hey, I'm Artem!
 #### I am studying at @SENATOROVAI
-![I am studying at @SENATOROVAI](https://arturssmirnovs.github.io/github-profile-readme-generator/images/banner.png)
+![I am studying at @SENATOROVAI]
 
 I'm learning data science
 
